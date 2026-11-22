@@ -4,18 +4,16 @@
     {
       "id": "neurai-lilygot3-s3",
       "name": "NeuraiWallet-LilygoT3-S3",
-      "version": "0.2.0-202609-0010",
-      "released_at": "2026-09-11",
-      "chips": [
-        "esp32s3"
-      ],
+      "version": "0.2.5-202611-0006",
+      "released_at": "2026-11-22",
+      "chips": ["esp32s3"],
       "flash_size": "16MB",
       "images": [
         {
           "offset": "0x0",
-          "file": "neurai-thw-s3-v0.2.0-202609-0010-production-merged.bin",
-          "sha256": "383315d9841e886ab11f9037aae811191e60cbcd882bf1272c393a56023f0ce1",
-          "url": "https://github.com/NeuraiProject/NeuraiHW/releases/download/bin/neurai-thw-s3-v0.2.0-202609-0010-production-merged.bin"
+          "file": "neurai-thw-s3-v0.2.5-202611-0006-production-merged.bin",
+          "sha256": "30e35cd4e7b4a21547507900b58f9b1ef9c6773d7e42528d982cb6614d6a4352",
+          "url": "https://github.com/NeuraiProject/NeuraiHW/releases/download/bin/neurai-thw-s3-v0.2.5-202611-0006-production-merged.bin"
         }
       ],
       "erase_before_flash": false,
@@ -26,7 +24,7 @@
           "label": "nvs"
         }
       ],
-      "notes": "Neurai hardware wallet firmware for LilyGO T-Display S3. Updating preserves your encrypted seed."
+      "notes": "NeuraiHW production firmware for LilyGO T-Display S3. Use an installer that preserves the NVS region when updating a configured wallet."
     }
   ]
 }
