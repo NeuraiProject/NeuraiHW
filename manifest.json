@@ -4,16 +4,16 @@
     {
       "id": "neurai-lilygot3-s3",
       "name": "NeuraiWallet-LilygoT3-S3",
-      "version": "0.2.5-202611-0006",
-      "released_at": "2026-11-22",
+      "version": "0.2.6-202612-0006",
+      "released_at": "2026-12-10",
       "chips": ["esp32s3"],
       "flash_size": "16MB",
       "images": [
         {
           "offset": "0x0",
-          "file": "neurai-thw-s3-v0.2.5-202611-0006-production-merged.bin",
-          "sha256": "30e35cd4e7b4a21547507900b58f9b1ef9c6773d7e42528d982cb6614d6a4352",
-          "url": "https://github.com/NeuraiProject/NeuraiHW/releases/download/bin/neurai-thw-s3-v0.2.5-202611-0006-production-merged.bin"
+          "file": "neurai-thw-s3-v0.2.6-202612-0006-production-merged.bin",
+          "sha256": "eeee48fefd34b885fc60d7540519708a664f823315e07cfc5e1f1d27cab77126",
+          "url": "https://github.com/NeuraiProject/NeuraiHW/releases/download/bin/neurai-thw-s3-v0.2.6-202612-0006-production-merged.bin"
         }
       ],
       "erase_before_flash": false,
